@@ -10,6 +10,7 @@ Solutions of DSA practice questions
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/BhoomikMahajan/Leetcode/tree/master/0229-majority-element-ii) |
 | [0771-jewels-and-stones](https://github.com/BhoomikMahajan/Leetcode/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
@@ -20,6 +21,7 @@ Solutions of DSA practice questions
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BhoomikMahajan/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/BhoomikMahajan/Leetcode/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -40,12 +42,15 @@ Solutions of DSA practice questions
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/BhoomikMahajan/Leetcode/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/BhoomikMahajan/Leetcode/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/BhoomikMahajan/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
