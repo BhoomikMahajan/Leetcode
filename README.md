@@ -14,4 +14,12 @@ Solutions of DSA practice questions
 |  |
 | ------- |
 | [0771-jewels-and-stones](https://github.com/BhoomikMahajan/Leetcode/tree/master/0771-jewels-and-stones) |
+## Array
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/BhoomikMahajan/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/BhoomikMahajan/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
