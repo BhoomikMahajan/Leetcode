@@ -9,6 +9,7 @@ Solutions of DSA practice questions
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
 | [0771-jewels-and-stones](https://github.com/BhoomikMahajan/Leetcode/tree/master/0771-jewels-and-stones) |
 ## String
 |  |
@@ -18,6 +19,7 @@ Solutions of DSA practice questions
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BhoomikMahajan/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -30,4 +32,20 @@ Solutions of DSA practice questions
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/BhoomikMahajan/Leetcode/tree/master/0050-powx-n) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/BhoomikMahajan/Leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
