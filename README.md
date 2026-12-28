@@ -22,4 +22,12 @@ Solutions of DSA practice questions
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BhoomikMahajan/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Math
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/BhoomikMahajan/Leetcode/tree/master/0050-powx-n) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/BhoomikMahajan/Leetcode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
