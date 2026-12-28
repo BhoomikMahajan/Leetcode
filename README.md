@@ -1,2 +1,5 @@
 # Leetcode
-My coding solutions — auto-pushed by CodePush
+Solutions of DSA practice questions 
+
+
+
